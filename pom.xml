@@ -11,7 +11,9 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>25</maven.compiler.release>
-        <jmonkey.version>3.4.0-stable</jmonkey.version>
+        <jmonkey.version>3.10.0-stable</jmonkey.version>
+        <!-- released separately from the engine, there is no 3.10.0-stable -->
+        <jmonkey.testdata.version>3.9.0-stable</jmonkey.testdata.version>
         <junit.version>6.1.3</junit.version>
     </properties>
 
@@ -40,7 +42,7 @@
         <!-- Light-Weight Java Game Library -->
         <dependency>
             <groupId>org.jmonkeyengine</groupId>
-            <artifactId>jme3-lwjgl</artifactId>
+            <artifactId>jme3-lwjgl3</artifactId>
             <version>${jmonkey.version}</version>
         </dependency>
 
@@ -48,7 +50,7 @@
         <dependency>
             <groupId>org.jmonkeyengine</groupId>
             <artifactId>jme3-testdata</artifactId>
-            <version>${jmonkey.version}</version>
+            <version>${jmonkey.testdata.version}</version>
         </dependency>
 
         <!-- allows use of the plugins, i.e. loading XML etc. -->
