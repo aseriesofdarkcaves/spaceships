@@ -1,11 +1,18 @@
 package com.asodc.spaceships;
 
 import com.jme3.app.SimpleApplication;
+import com.jme3.system.AppSettings;
 import com.jme3.ui.Picture;
 
 public class HudProofOfConcept extends SimpleApplication {
     public static void main(String... args) {
-        new HudProofOfConcept().start();
+        AppSettings appSettings = new AppSettings(true);
+        // closing a native Wayland window can crash GNOME, so use X11 (only affects Linux)
+        appSettings.setX11PlatformPreferred(true);
+
+        HudProofOfConcept app = new HudProofOfConcept();
+        app.setSettings(appSettings);
+        app.start();
     }
 
     @Override

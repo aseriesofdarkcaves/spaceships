@@ -65,6 +65,8 @@ public class SpaceshipsApp extends SimpleApplication {
         AppSettings appSettings = new AppSettings(true);
         appSettings.setTitle("Spaceships");
         appSettings.setResolution(1280, 720);
+        // closing a native Wayland window can crash GNOME, so use X11 (only affects Linux)
+        appSettings.setX11PlatformPreferred(true);
 
         SpaceshipsApp app = new SpaceshipsApp();
         app.setShowSettings(false);
